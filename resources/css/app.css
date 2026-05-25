@@ -1,0 +1,19 @@
+/* Archivo: resources/css/app.css */
+@import "tailwindcss";
+
+@theme {
+    /* Fuente técnica para todo el sistema */
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-sans: 'Inter', sans-serif;
+}
+
+@utility grid-bg {
+    background-image: radial-gradient(circle, #262626 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+
+/* Scrollbar minimalista */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 0px; }
+::-webkit-scrollbar-thumb:hover { background: #374151; }
